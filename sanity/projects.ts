@@ -28,6 +28,12 @@ export const Projects = {
       type: "string",
     },
     {
+      name: "description",
+      title: "Project Description",
+      type: "array", 
+      of: [{ type: "block" }],
+    },
+    {
       name: "image",
       title: "image",
       type: "array",
